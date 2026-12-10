@@ -1,15 +1,14 @@
 {
     "name": "mgamadeus/ddd-common-geo",
     "description": "Addresses, geocoding, GeoRegions, GeoTypes for mgamadeus/ddd",
-    "minimum-stability": "dev",
-    "prefer-stable": true,
+    "minimum-stability": "stable",
     "license": "MIT",
     "homepage": "https://github.com/ddd-framework/ddd-geo",
     "support": {
         "issues": "https://github.com/ddd-framework/ddd-geo/issues",
         "source": "https://github.com/ddd-framework/ddd-geo"
     },
-    "version": "1.0.18",
+    "version": "2.0.0",
     "authors": [
         {
             "name": "Marius-Eugen Gerdan",
@@ -17,8 +16,8 @@
         }
     ],
     "require": {
-        "mgamadeus/ddd-common-political": "dev-env-cut as 1.1.0",
-        "mgamadeus/ddd": "dev-env-cut as 4.0.0"
+        "mgamadeus/ddd-common-political": "^1.1",
+        "mgamadeus/ddd": "^4.0"
     },
     "autoload": {
         "psr-4": {

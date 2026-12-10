@@ -2,7 +2,7 @@
 
 Notes on what applications must do after an upgrade. Every release is described in its commit message and tag.
 
-## Unreleased
+## 2.0.0
 
 **BREAKING: major release 2.0.0.** The env variables of the Google API keys have new names (domain, feature, provider,
 kind). The old names are not read any more: no alias, no fallback.
