@@ -1,6 +1,6 @@
 ---
 name: ddd-module-geo-specialist
-description: Work with the ddd-common-geo module -- PostalAddress, GeoRegion hierarchy, geocoding, reverse geocoding, Argus integration, GeoType lookup, and Google Places. Use when creating or modifying geo entities, services, or geocoding logic.
+description: Work with the ddd-common-geo module -- PostalAddress, GeoRegion hierarchy, geocoding, reverse geocoding, Argus integration, GeoType lookup, and Google Places. Covers the Google API key env variables GEO_GEOCODING_GOOGLE_API_KEY and GEO_PLACES_GOOGLE_API_KEY (renamed in 2.0.0, the old names are not read). Use when creating or modifying geo entities, services, or geocoding logic, setting the Google Geocoding or Places API key, or geocoding answers without a key after the move to 2.0.0.
 metadata:
   author: mgamadeus
   version: "1.1.0"
@@ -399,6 +399,10 @@ GEO_PLACES_GOOGLE_API_KEY=...      # Google Places API key (GooglePlacesService)
 The Argus API URL and token are env variables of `mgamadeus/ddd-argus` (see its README). The account the CLI acts as
 for Argus is the setting `Common.Cli.defaultAccountIdForCliOperations` of `mgamadeus/ddd` (an account with
 `SUPER_ADMIN`), not an env variable.
+
+Since 2.0.0 the keys carry these names only: the names before 2.0.0 are not read (no alias, no fallback), so a service
+built with an old name runs without a key. `vendor/bin/ddd-renames` rewrites the old names in an application from the
+package's `renames.json`; the CHANGELOG lists the pairs. No setting of this package lives in env.
 
 ---
 
