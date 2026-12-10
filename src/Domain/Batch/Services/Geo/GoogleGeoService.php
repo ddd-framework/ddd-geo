@@ -25,7 +25,7 @@ class GoogleGeoService extends Service
 
     public function __construct()
     {
-        $this->apiKey = Config::getEnv('GOOGLE_GEOCODING_API_KEY');
+        $this->apiKey = Config::getEnv('GEO_GEOCODING_GOOGLE_API_KEY');
 
         // Legacy v1 client — used for reverse geocoding (not available in v4beta)
         $this->legacyClient = new Client([

@@ -127,10 +127,13 @@ security:
 ### Environment Variables
 
 ```env
-ARGUS_API_ENDPOINT=https://...              # Argus API base URL (required)
-CLI_DEFAULT_ACCOUNT_ID_FOR_CLI_OPERATIONS=1 # Account with SUPER_ADMIN for Argus auth
-GOOGLE_GEOCODING_API_KEY=...                # Google API key (for batch services)
+GEO_GEOCODING_GOOGLE_API_KEY=...   # Google Geocoding API key (GoogleGeoService, batch services)
+GEO_PLACES_GOOGLE_API_KEY=...      # Google Places API key (GooglePlacesService)
 ```
+
+The Argus API URL and token are env variables of `mgamadeus/ddd-argus` (see its README). The account the CLI acts as
+for Argus is the setting `Common.Cli.defaultAccountIdForCliOperations` of `mgamadeus/ddd` (an account with
+`SUPER_ADMIN`), not an env variable.
 
 ## Batch Endpoints
 

@@ -1,0 +1,19 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ddd-framework/ddd/main/tools/Renames/renames.schema.json",
+    "format": 1,
+    "package": "mgamadeus/ddd-common-geo",
+    "renames": [
+        {
+            "version": "2.0.0",
+            "kind": "envVar",
+            "old": "GOOGLE_GEOCODING_API_KEY",
+            "new": "GEO_GEOCODING_GOOGLE_API_KEY"
+        },
+        {
+            "version": "2.0.0",
+            "kind": "envVar",
+            "old": "GOOGLE_PLACES_API_KEY",
+            "new": "GEO_PLACES_GOOGLE_API_KEY"
+        }
+    ]
+}

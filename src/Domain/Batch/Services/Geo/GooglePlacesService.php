@@ -62,7 +62,7 @@ class GooglePlacesService extends Service
 
     public function __construct()
     {
-        $this->apiKey = Config::getEnv('GOOGLE_PLACES_API_KEY');
+        $this->apiKey = Config::getEnv('GEO_PLACES_GOOGLE_API_KEY');
 
         $this->client = new Client([
             'base_uri' => 'https://places.googleapis.com',
