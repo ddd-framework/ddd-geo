@@ -104,7 +104,7 @@ Address String/Coordinates
 | `ArgusGeoGooglePlaceById` | `POST:/rc-locations/geocode_by_placeid` | 1 month |
 | `ArgusGeoRegion` | `POST:/common/geodata/geocodeGeoRegion` | 1 month |
 
-All require `ARGUS_API_ENDPOINT` environment variable.
+All require the Argus API URL (`PLATFORM_ARGUS_API_URL`, an env variable of `mgamadeus/ddd-argus`).
 
 ## Batch Endpoints
 

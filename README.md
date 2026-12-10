@@ -84,7 +84,7 @@ $address = $postalAddressService->createAddress(
 | `ArgusGeoGooglePlaceById` | `POST:/rc-locations/geocode_by_placeid` | 1 month |
 | `ArgusGeoRegion` | `POST:/common/geodata/geocodeGeoRegion` | 1 month |
 
-All require `ARGUS_API_ENDPOINT` to be configured.
+All require the Argus API URL to be configured (`PLATFORM_ARGUS_API_URL`, an env variable of [ddd-argus](https://github.com/ddd-framework/ddd-argus), see its README).
 
 ## Setup
 
